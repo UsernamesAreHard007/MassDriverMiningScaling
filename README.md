@@ -29,7 +29,7 @@ In vanilla Aurora, every Mass Driver moves a fixed `5,000 tons` per increment-ye
 
 1. Ensure **AuroraPatch** is already installed in your Aurora folder (providing `AuroraPatch.exe` and `0Harmony.dll`).
 2. Download the release `.zip` and extract it into `<Aurora>\Patches\` so that `MassDriverMiningScaling.dll` sits inside `<Aurora>\Patches\MassDriverMiningScaling\`.
-3. Launch Aurora via `AuroraPatch.exe`, tick **MassDriverMiningScaling**, and check `AuroraPatch.log` for:
+3. Launch Aurora via `AuroraPatch.exe` and check `AuroraPatch.log` for:
    ```text
    [MassDriverMiningScaling] Active ... Summary row updated: yes.
    ```
