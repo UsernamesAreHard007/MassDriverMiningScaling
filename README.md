@@ -55,5 +55,3 @@ If you prefer to compile the mod yourself (or adjust the tuning knobs in `MassDr
    ```
    *(Replace `"C:\Path\To\Aurora"` with the path to your Aurora 3.3.1 installation folder.)*
 4. The build automatically copies `MassDriverMiningScaling.dll` into `<Aurora>\Patches\MassDriverMiningScaling\`.
-
-*(Note: For release binaries, add `<DebugType>none</DebugType>` and `<DebugSymbols>false</DebugSymbols>` to `MassDriverMiningScaling.csproj` so no local paths are embedded in the compiled `.dll`.)*
